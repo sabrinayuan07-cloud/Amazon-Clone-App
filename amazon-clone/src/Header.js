@@ -2,6 +2,7 @@ import React from 'react'
 import './Header.css'
 import SearchIcon from '@mui/icons-material/Search'
 import ShoppingBasketIcon from '@mui/icons-material/ShoppingBasket'
+import ArrowDropDown from '@mui/icons-material/ArrowDropDown'
 
 function Header() {
   return (
@@ -15,10 +16,16 @@ function Header() {
             <SearchIcon className='header__searchIcon' />
         </div>
 
+        <div className="header_country">
+            <span className="header_flag">🇨🇦</span>
+            <span className="header_lang">EN</span>
+            <ArrowDropDown className="header_arrow" />
+        </div>
+
         <div className="header__nav">
             <div className='header__option'>
-                <span className='header__optionLineOne'>Hello</span>
-                <span className='header__optionLineTwo'>Sign in</span>
+                <span className='header__optionLineOne'>Hello, sign in</span>
+                <span className='header__optionLineTwo'>Accounts & Lists</span>
             </div>
 
             <div className='header__option'>
