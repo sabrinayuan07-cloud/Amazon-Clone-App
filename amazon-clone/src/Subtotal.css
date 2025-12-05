@@ -1,0 +1,32 @@
+.subtotal {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 300px;
+    height: 100px;
+    padding: 20px;
+    border: 1px solid lightgray;
+    border-radius: 3px;
+    background-color: white;
+
+}
+
+.subtotal__gift {
+    display: flex;
+    align-items: center;
+}
+
+.subtotal__gift > input {
+    margin-right: 5px;
+}
+
+.subtotal > button {
+    background: rgb(255, 216, 20);
+    border: 1px solid;
+    margin-top: auto;
+    border-color: #a88734 #9c7e31 #846a29;
+    color: #111;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 30px;
+}

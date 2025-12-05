@@ -41,11 +41,12 @@
 }
 
 .product > button {
-    background: #f0c14b;
+    background: rgb(255, 216, 20);
     border: 1px solid;
     margin-top: auto;
     border-color: #a88734 #9c7e31 #846a29;
     color: #111;
     padding: 8px;
     cursor: pointer;
+    border-radius: 30px;
 }
